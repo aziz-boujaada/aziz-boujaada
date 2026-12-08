@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile.svg" width="100%" alt="Aziz Boujaada — Full Stack Software Developer, GitHub activity and projects" />
+<img src="https://raw.githubusercontent.com/aziz-boujaada/aziz-boujaada/main/assets/profile.svg?v=2" width="100%" alt="Aziz GitHub Profile" />
   <br/>
   <a href="https://github.com/aziz-boujaada">GitHub</a> · <a href="https://www.linkedin.com/in/aziz-boujaada/">LinkedIn</a>
 </div>
