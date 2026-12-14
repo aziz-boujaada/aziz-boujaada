@@ -15,7 +15,7 @@
 <text x="409" y="246" fill="#f8ef25" font-size="13" font-weight="400" font-family="monospace">DevOps / CI-CD</text>
 <text x="34" y="304" fill="#f4f4f5" font-size="25" font-weight="700" font-family="Arial,sans-serif">On GitHub</text>
 <rect x="34" y="325" width="262" height="112" rx="10" fill="#f8ef25" stroke="none"/>
-<text x="50" y="377" fill="#111" font-size="40" font-weight="700" font-family="Arial,sans-serif">1,207</text>
+<text x="50" y="377" fill="#111" font-size="40" font-weight="700" font-family="Arial,sans-serif">1,202</text>
 <text x="50" y="410" fill="#303020" font-size="14" font-weight="400" font-family="Arial,sans-serif">Contributions / last year</text>
 <rect x="309" y="325" width="262" height="112" rx="10" fill="#191a1e" stroke="none"/>
 <text x="325" y="377" fill="#f4f4f5" font-size="40" font-weight="700" font-family="Arial,sans-serif">62</text>
@@ -353,11 +353,14 @@
 <text x="763" y="576" fill="#111" font-size="9" font-weight="600" font-family="Arial,sans-serif">11</text>
 <rect x="760" y="586" width="21" height="18" rx="3" fill="#9b9019" stroke="none"/>
 <text x="763" y="599" fill="#fff" font-size="9" font-weight="600" font-family="Arial,sans-serif">6</text>
-<rect x="760" y="609" width="21" height="18" rx="3" fill="#28292d" stroke="none"/>
+<rect x="760" y="609" width="21" height="18" rx="3" fill="#554f17" stroke="none"/>
+<text x="763" y="622" fill="#fff" font-size="9" font-weight="600" font-family="Arial,sans-serif">4</text>
 <rect x="760" y="632" width="21" height="18" rx="3" fill="#28292d" stroke="none"/>
 <rect x="760" y="655" width="21" height="18" rx="3" fill="#28292d" stroke="none"/>
 <rect x="760" y="678" width="21" height="18" rx="3" fill="#28292d" stroke="none"/>
 <rect x="788" y="540" width="21" height="18" rx="3" fill="#28292d" stroke="none"/>
+<rect x="788" y="563" width="21" height="18" rx="3" fill="#554f17" stroke="none"/>
+<text x="791" y="576" fill="#fff" font-size="9" font-weight="600" font-family="Arial,sans-serif">3</text>
 <text x="60" y="719" fill="#a5a6ad" font-size="12" font-weight="400" font-family="Arial,sans-serif">Less  ▪  More</text>
 <text x="34" y="785" fill="#f4f4f5" font-size="24" font-weight="700" font-family="Arial,sans-serif">Monthly activity</text>
 <rect x="34" y="805" width="812" height="185" rx="10" fill="#191a1e" stroke="none"/>
@@ -394,8 +397,8 @@
 <rect x="705" y="866.3636363636364" width="42" height="83.63636363636364" rx="4" fill="#414248" stroke="none"/>
 <text x="705" y="860.3636363636364" fill="#a5a6ad" font-size="11" font-weight="400" font-family="Arial,sans-serif">92</text>
 <text x="705" y="973" fill="#a5a6ad" font-size="12" font-weight="400" font-family="Arial,sans-serif">Nov</text>
-<rect x="770" y="913.6363636363636" width="42" height="36.36363636363637" rx="4" fill="#414248" stroke="none"/>
-<text x="770" y="907.6363636363636" fill="#a5a6ad" font-size="11" font-weight="400" font-family="Arial,sans-serif">40</text>
+<rect x="770" y="907.2727272727273" width="42" height="42.72727272727273" rx="4" fill="#414248" stroke="none"/>
+<text x="770" y="901.2727272727273" fill="#a5a6ad" font-size="11" font-weight="400" font-family="Arial,sans-serif">47</text>
 <text x="770" y="973" fill="#a5a6ad" font-size="12" font-weight="400" font-family="Arial,sans-serif">Dec</text>
 <rect x="34" y="1020" width="812" height="210" rx="10" fill="#17181b" stroke="none"/>
 <rect x="50" y="1035" width="10" height="10" rx="5" fill="#ff625f" stroke="none"/>
